@@ -1,63 +1,58 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-
+<html>
 <head>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Link de cada atividade</title>
-	<link rel="shortcut icon" href="icons/capivaraIcon.png">
-	<link rel="stylesheet" href="css/estilos.css">
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="Portfólio pessoal de Pedro Henrique — Engenheiro de Software.">
+
+  <!--
+    Uncomment the tag below to lay the app out underneath the parts of the
+    screen that the device obstructs, such as a display cutout, the rounded
+    corners of the screen, or a home indicator.
+
+    Without it, the browser keeps the app clear of them, and `SafeArea` and
+    `MediaQuery.paddingOf` report no padding. With it, the app covers the whole
+    screen, and it is up to the app to keep its own content out of the way,
+    which is what `SafeArea` is for.
+  -->
+  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> -->
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Pedro Henrique | Portfólio">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>Pedro Henrique | Portfólio</title>
+  <link rel="manifest" href="manifest.json">
 </head>
-
 <body>
-	<img src="images/logo_urutai.png" id="imgLogoIf" width="100">
-	<h2 id="h2paginaInicial" align="center">ATIVIDADES</h2>
-	<button>&#9776;</button>
-	<nav>
-		
-		<div class =  "menu">
-			<ul id=paginaInicial>
-				<li><a href="angular.html">
-						<label >Atividade 4 Angular</label>
-					</a></li>
-				<li><a href="atividadeListaDesordenada.html">
-					<label >Atividade 5 Lista Desordenada</label>
-					</a></li>
-				<li><a href="atividadeListaOrdenada.html">
-					<label >Atividade 5 lista Ordenada</label>
-					</a></li>
-				<li><a href="formulario1.html">
-					<label >Atividade 6 Formulario 1</label>
-					</a></li>
-				<li><a href="formulario2.html">
-					<label >Atividade 6 Formulario 2</label>
-					</a></li>
-				<li><a href="formulario3.html">
-					<label >Atividade 6 Formulario 3</label>
-					</a></li>
-				<li><a href="formulario4.html">
-					<label >Atividade 6 Formulario 4</label>
-					</a></li>
-				<li><a href="definicaoCss.html">
-					<label >Atividade 7 DefiniçãoCSS</label>
-					</a></li>
-				<li><a href="FormularioEstilizado.html"><label>Atividade 8 Formulario com css</label>
-				</a></li>
-				<li><a href="projetoSalaAngular.html"><label>Atividade sobre o tema do projeto e animação simples</label>
-				</a></li>
-				<li><a href="primeiraAtividadeJS.html">Atividade sobre calculo de gasolina ou etanol
-				</a></li>
-				<li><a href="televisao.html">Atividade Televisão
-				</a></li>
-				<li><a href="https://steady-sunburst-182d72.netlify.app/">projetoAngular
-				</a></li>
-				<li><a href="projetojs/index.html">Projeto de sala</a></li>
-			</ul>
-		</div>
-	</nav>
-	<main>
-		
-	</main>
-</body>
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
 
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <script src="flutter_bootstrap.js" async></script>
+</body>
 </html>
